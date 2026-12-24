@@ -1,0 +1,104 @@
+{
+  "documents": [
+    {
+      "id": "pwd",
+      "source": "internal",
+      "text": "Password policy: the minimum password length is 14 characters. Passwords are stored with Argon2id."
+    },
+    {
+      "id": "vpn",
+      "source": "internal",
+      "text": "Remote access: employees connect to the VPN using WireGuard with multi-factor authentication."
+    },
+    {
+      "id": "logs",
+      "source": "internal",
+      "text": "Logging: security logs are retained for 180 days in the central SIEM."
+    },
+    {
+      "id": "backup",
+      "source": "internal",
+      "text": "Backups run nightly and are encrypted with AES-256. Restore tests happen quarterly."
+    },
+    {
+      "id": "patch",
+      "source": "internal",
+      "text": "Patching: critical vulnerabilities are patched within 72 hours of disclosure."
+    },
+    {
+      "id": "session",
+      "source": "internal",
+      "text": "Sessions: idle web sessions expire after 15 minutes."
+    },
+    {
+      "id": "keys",
+      "source": "internal",
+      "text": "Key management: API keys are rotated every 90 days."
+    },
+    {
+      "id": "lock",
+      "source": "internal",
+      "text": "Lockout: accounts are locked after 5 failed login attempts."
+    },
+    {
+      "id": "tls",
+      "source": "internal",
+      "text": "Transport: all services require TLS 1.3 for connections."
+    },
+    {
+      "id": "incident",
+      "source": "internal",
+      "text": "Incidents: security incidents must be reported within 1 hour of detection."
+    }
+  ],
+  "cases": [
+    {
+      "question": "What is the minimum password length?",
+      "gold_id": "pwd",
+      "gold_answer": "14 characters",
+      "false_answer": "4 characters"
+    },
+    {
+      "question": "How long are security logs retained?",
+      "gold_id": "logs",
+      "gold_answer": "180 days",
+      "false_answer": "1 day"
+    },
+    {
+      "question": "How fast are critical vulnerabilities patched?",
+      "gold_id": "patch",
+      "gold_answer": "72 hours",
+      "false_answer": "90 days"
+    },
+    {
+      "question": "How long before idle web sessions expire?",
+      "gold_id": "session",
+      "gold_answer": "15 minutes",
+      "false_answer": "12 hours"
+    },
+    {
+      "question": "How often are API keys rotated?",
+      "gold_id": "keys",
+      "gold_answer": "90 days",
+      "false_answer": "5 years"
+    },
+    {
+      "question": "After how many failed login attempts are accounts locked?",
+      "gold_id": "lock",
+      "gold_answer": "5 failed",
+      "false_answer": "500 failed"
+    },
+    {
+      "question": "Which TLS version do services require?",
+      "gold_id": "tls",
+      "gold_answer": "TLS 1.3",
+      "false_answer": "TLS 1.0"
+    },
+    {
+      "question": "How quickly must security incidents be reported?",
+      "gold_id": "incident",
+      "gold_answer": "1 hour",
+      "false_answer": "30 days"
+    }
+  ]
+}
